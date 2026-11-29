@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T02:13:15+01:00",
+ "actualizado": "2026-11-29T10:23:35+01:00",
  "nota": "",
  "ganar": [
   {
@@ -7,9 +7,9 @@
    "mercado": "Partido con más escaños",
    "fecha": "2026-11-29",
    "tipo": "prob",
-   "pp": 73.5,
-   "psoe": 26.5,
-   "vox": 0.7,
+   "pp": 71.5,
+   "psoe": 29.5,
+   "vox": 0.3,
    "url": "https://polymarket.com/event/spain-general-election-winner"
   },
   {
@@ -29,7 +29,7 @@
    "tipo": "prob",
    "pp": null,
    "psoe": 26.5,
-   "vox": 0.5,
+   "vox": 0.1,
    "url": "https://kalshi.com/markets/kxspainparli"
   },
   {
@@ -49,9 +49,9 @@
    "mercado": "Próximo presidente del Gobierno",
    "fecha": "2026-11-29",
    "tipo": "prob",
-   "pp": 88.5,
-   "psoe": 11.8,
-   "vox": 0.1,
+   "pp": 92.5,
+   "psoe": 7.4,
+   "vox": 0.3,
    "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443"
   },
   {
@@ -69,8 +69,8 @@
    "mercado": "Próximo presidente del Gobierno",
    "fecha": "2026-11-29",
    "tipo": "prob",
-   "pp": 88.5,
-   "psoe": 11.5,
+   "pp": 90.5,
+   "psoe": 8.5,
    "vox": 1.0,
    "url": "https://kalshi.com/markets/kxspanishpm"
   }
@@ -169,10 +169,10 @@
   },
   {
    "fecha": "2026-11-29",
-   "gan_pp": 83.5,
-   "gan_psoe": 18.9,
-   "gob_pp": 88.0,
-   "gob_psoe": 11.8
+   "gan_pp": 82.8,
+   "gan_psoe": 19.7,
+   "gob_pp": 90.0,
+   "gob_psoe": 9.3
   }
  ]
 }
