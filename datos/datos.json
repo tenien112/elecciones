@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-28T20:55:59+01:00",
- "nota": "Veda de encuestas en España desde el 24/11: se muestran las últimas publicadas.",
+ "actualizado": "2026-11-29T02:13:15+01:00",
+ "nota": "",
  "encuestas": [
   {
    "instituto": "GESOP",
@@ -342,6 +342,13 @@
   },
   {
    "fecha": "2026-11-28",
+   "pp": 31.2,
+   "psoe": 28.6,
+   "vox": 17.6,
+   "fa": 7.0
+  },
+  {
+   "fecha": "2026-11-29",
    "pp": 31.2,
    "psoe": 28.6,
    "vox": 17.6,

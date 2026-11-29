@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-11-28T20:55:59+01:00",
+ "actualizado": "2026-11-29T02:13:15+01:00",
  "nota": "",
  "ganar": [
   {
    "casa": "Polymarket",
    "mercado": "Partido con más escaños",
-   "fecha": "2026-11-28",
+   "fecha": "2026-11-29",
    "tipo": "prob",
    "pp": 73.5,
-   "psoe": 27.5,
-   "vox": 0.4,
+   "psoe": 26.5,
+   "vox": 0.7,
    "url": "https://polymarket.com/event/spain-general-election-winner"
   },
   {
    "casa": "Manifold (dinero ficticio)",
    "mercado": "Partido ganador",
-   "fecha": "2026-11-28",
+   "fecha": "2026-11-29",
    "tipo": "prob",
    "pp": 91.0,
    "psoe": 8.9,
@@ -25,20 +25,20 @@
   {
    "casa": "Kalshi",
    "mercado": "Partido ganador",
-   "fecha": "2026-11-28",
+   "fecha": "2026-11-29",
    "tipo": "prob",
    "pp": null,
    "psoe": 26.5,
-   "vox": 0.4,
+   "vox": 0.5,
    "url": "https://kalshi.com/markets/kxspainparli"
   },
   {
    "casa": "Manifold 2 (dinero ficticio)",
    "mercado": "Partido con más escaños",
-   "fecha": "2026-11-28",
+   "fecha": "2026-11-29",
    "tipo": "prob",
-   "pp": 89.0,
-   "psoe": 10.9,
+   "pp": 86.0,
+   "psoe": 13.9,
    "vox": 0.0,
    "url": "https://manifold.markets/AlbertoMC/which-party-will-win-the-most-seats-c09AA2cR00"
   }
@@ -47,17 +47,17 @@
   {
    "casa": "Polymarket",
    "mercado": "Próximo presidente del Gobierno",
-   "fecha": "2026-11-28",
+   "fecha": "2026-11-29",
    "tipo": "prob",
-   "pp": 87.5,
-   "psoe": 12.5,
-   "vox": 0.2,
+   "pp": 88.5,
+   "psoe": 11.8,
+   "vox": 0.1,
    "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443"
   },
   {
    "casa": "Manifold (dinero ficticio)",
    "mercado": "Próximo presidente del Gobierno",
-   "fecha": "2026-11-28",
+   "fecha": "2026-11-29",
    "tipo": "prob",
    "pp": 87.0,
    "psoe": 12.0,
@@ -67,11 +67,11 @@
   {
    "casa": "Kalshi",
    "mercado": "Próximo presidente del Gobierno",
-   "fecha": "2026-11-28",
+   "fecha": "2026-11-29",
    "tipo": "prob",
    "pp": 88.5,
    "psoe": 11.5,
-   "vox": 2.0,
+   "vox": 1.0,
    "url": "https://kalshi.com/markets/kxspanishpm"
   }
  ],
@@ -166,6 +166,13 @@
    "gan_psoe": 18.4,
    "gob_pp": 87.7,
    "gob_psoe": 12.0
+  },
+  {
+   "fecha": "2026-11-29",
+   "gan_pp": 83.5,
+   "gan_psoe": 18.9,
+   "gob_pp": 88.0,
+   "gob_psoe": 11.8
   }
  ]
 }
