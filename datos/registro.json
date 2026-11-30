@@ -2438,6 +2438,56 @@
     "psoe": 22.6,
     "vox": 0.1
    }
+  },
+  {
+   "t": "2026-11-30T01:44:56+01:00",
+   "o": "auto",
+   "enc": {
+    "pp": 32.3,
+    "psoe": 30.2,
+    "vox": 16.7,
+    "fa": 6.7,
+    "fv": 1.5,
+    "erc": 2.6,
+    "junts": 1.3,
+    "bildu": 1.5,
+    "pnv": 0.7,
+    "bng": 0.9,
+    "cc": 0.4,
+    "aa": 1.9,
+    "podemos": 0.8,
+    "salf": 1.7
+   },
+   "fuentes": [
+    "Sigma Dos 2026-11-29",
+    "Demoscopia Servicios 2026-11-29",
+    "NC Report 2026-11-29",
+    "SW Demoscopia 2026-11-29"
+   ],
+   "todas": {
+    "pp": 31.2,
+    "psoe": 28.7,
+    "podemos": 0.8,
+    "pnv": 0.8,
+    "cc": 0.4,
+    "bildu": 1.5,
+    "vox": 17.9,
+    "bng": 0.9,
+    "junts": 1.3,
+    "salf": 2,
+    "erc": 2.5,
+    "fa": 5.6
+   },
+   "gob": {
+    "pp": 98.1,
+    "psoe": 1.0,
+    "vox": 0.6
+   },
+   "gan": {
+    "pp": 95.1,
+    "psoe": 10.2,
+    "vox": 0.1
+   }
   }
  ]
 }

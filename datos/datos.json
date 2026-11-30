@@ -1,109 +1,109 @@
 {
- "actualizado": "2026-11-29T19:16:04+01:00",
+ "actualizado": "2026-11-30T01:44:56+01:00",
  "nota": "",
  "encuestas": [
   {
-   "instituto": "GESOP",
-   "medio": "The Adelaide Review",
-   "fecha": "2026-11-28",
+   "instituto": "Sigma Dos",
+   "medio": "El Mundo",
+   "fecha": "2026-11-29",
    "pp": {
-    "pct": 32.1,
-    "esc": "130-136"
+    "pct": 32.6,
+    "esc": "131-136"
    },
    "psoe": {
-    "pct": 27.8,
-    "esc": "107-112"
+    "pct": 28.8,
+    "esc": "119-124"
    },
    "vox": {
-    "pct": 16.6,
-    "esc": "52-57"
+    "pct": 16.2,
+    "esc": "44-48"
    },
    "fa": {
-    "pct": 8.7,
-    "esc": "14-18"
+    "pct": 6.1,
+    "esc": "11-12"
    },
    "fv": {
-    "pct": null,
-    "esc": "s/d"
+    "pct": 1.5,
+    "esc": "4"
    },
    "erc": {
-    "pct": 2.9,
-    "esc": "9-12"
+    "pct": 2.6,
+    "esc": "9-10"
    },
    "junts": {
-    "pct": 1.1,
-    "esc": "3-4"
+    "pct": 1.4,
+    "esc": "4-5"
    },
    "bildu": {
-    "pct": null,
-    "esc": "s/d"
+    "pct": 1.6,
+    "esc": "7-8"
    },
    "pnv": {
-    "pct": null,
-    "esc": "s/d"
+    "pct": 0.7,
+    "esc": "2-3"
    },
    "bng": {
-    "pct": null,
-    "esc": "s/d"
+    "pct": 0.8,
+    "esc": "2"
    },
    "cc": {
-    "pct": null,
-    "esc": "s/d"
+    "pct": 0.4,
+    "esc": "1"
    },
    "aa": {
-    "pct": null,
-    "esc": "s/d"
+    "pct": 2.0,
+    "esc": "4-5"
    },
    "podemos": {
     "pct": 0.7,
     "esc": "0"
    },
    "salf": {
-    "pct": 1.6,
-    "esc": "0"
+    "pct": null,
+    "esc": "s/d"
    },
-   "ppvox": "182-193",
-   "url": "https://encuestas.adelaidereview.com.au/quinto-sondeo-elecciones-generales-espana-2026-29n-przj-7mQ4d9W.html"
+   "ppvox": "175-184",
+   "url": "https://www.rtve.es/noticias/20261129/elecciones-2026-sondeo-posibles-resultados/17319702.shtml"
   },
   {
-   "instituto": "Data10",
-   "medio": "Okdiario",
-   "fecha": "2026-11-23",
+   "instituto": "Demoscopia Servicios",
+   "medio": "ESdiario",
+   "fecha": "2026-11-29",
    "pp": {
-    "pct": 31.8,
-    "esc": "131"
+    "pct": 33.2,
+    "esc": "134-137"
    },
    "psoe": {
-    "pct": 28.3,
-    "esc": "117"
+    "pct": 30.0,
+    "esc": "119-124"
    },
    "vox": {
-    "pct": 18.4,
-    "esc": "62"
+    "pct": 16.4,
+    "esc": "51-53"
    },
    "fa": {
-    "pct": 6.3,
-    "esc": "8"
+    "pct": 7.1,
+    "esc": "9-10"
    },
    "fv": {
     "pct": null,
     "esc": "s/d"
    },
    "erc": {
-    "pct": 2.5,
-    "esc": "9"
+    "pct": 2.6,
+    "esc": "11"
    },
    "junts": {
-    "pct": 1.4,
-    "esc": "5"
+    "pct": 1.2,
+    "esc": "4-5"
    },
    "bildu": {
-    "pct": 1.5,
-    "esc": "8"
+    "pct": 1.4,
+    "esc": "7"
    },
    "pnv": {
-    "pct": 0.8,
-    "esc": "4"
+    "pct": 0.7,
+    "esc": "3"
    },
    "bng": {
     "pct": 0.9,
@@ -114,145 +114,145 @@
     "esc": "1"
    },
    "aa": {
-    "pct": 1.6,
-    "esc": "3"
+    "pct": 1.8,
+    "esc": "3-4"
    },
    "podemos": {
-    "pct": 1.2,
+    "pct": 0.9,
     "esc": "0"
    },
    "salf": {
-    "pct": 1.8,
+    "pct": 1.7,
     "esc": "0"
    },
-   "ppvox": "193",
-   "url": "https://okdiario.com/espana/ultima-encuesta-publicada-espana-antes-del-29-n-pp-saca-psoe-14-escanos-tendra-vox-mayoria-absoluta-193-21252508"
+   "ppvox": "185-190",
+   "url": "https://www.esdiario.com/nacional/261129/204285/feijoo-gana-sera-presidente-mayoria-184-escanos-record-participacion-tumba-sanchez.html"
   },
   {
-   "instituto": "AtlasIntel",
-   "medio": "PollsterGraph",
-   "fecha": "2026-11-23",
+   "instituto": "NC Report",
+   "medio": "La Razón",
+   "fecha": "2026-11-29",
    "pp": {
-    "pct": 29.1,
-    "esc": "121"
+    "pct": 32.9,
+    "esc": "132-136"
    },
    "psoe": {
-    "pct": 29.8,
-    "esc": "120"
+    "pct": 29.1,
+    "esc": "112-116"
    },
    "vox": {
-    "pct": 17.8,
-    "esc": "64"
+    "pct": 19.0,
+    "esc": "64-67"
    },
    "fa": {
-    "pct": 7.4,
-    "esc": "13"
+    "pct": null,
+    "esc": "11-13"
    },
    "fv": {
     "pct": null,
     "esc": "s/d"
    },
    "erc": {
-    "pct": 2.7,
-    "esc": "11"
+    "pct": null,
+    "esc": "8-9"
    },
    "junts": {
-    "pct": 1.3,
-    "esc": "5"
+    "pct": null,
+    "esc": "5-6"
    },
    "bildu": {
-    "pct": 1.4,
-    "esc": "7"
+    "pct": null,
+    "esc": "7-8"
    },
    "pnv": {
-    "pct": 0.9,
-    "esc": "4"
+    "pct": null,
+    "esc": "3-4"
    },
    "bng": {
-    "pct": 0.9,
+    "pct": null,
     "esc": "2"
    },
    "cc": {
-    "pct": 0.6,
-    "esc": "3"
+    "pct": null,
+    "esc": "1"
    },
    "aa": {
     "pct": null,
-    "esc": "s/d"
+    "esc": "3"
    },
    "podemos": {
-    "pct": 1.2,
+    "pct": null,
     "esc": "0"
    },
    "salf": {
-    "pct": 2.1,
+    "pct": null,
     "esc": "0"
    },
-   "ppvox": "185",
-   "url": "https://web.archive.org/web/20261123222750/https://pollstergraph.com/uploads/reports/atlas/atlas-pollstergraph-es-20261123-f8115c808c94.pdf"
+   "ppvox": "196-203",
+   "url": "https://www.larazon.es/espana/vox-sumarian-194-201-escanos-sanchez-perderia-nueve-diputados-segun-report_202611296b0c774aff6fec29219e2174.html"
   },
   {
-   "instituto": "Sigma Dos",
-   "medio": "El Mundo",
-   "fecha": "2026-11-23",
+   "instituto": "SW Demoscopia",
+   "medio": "La Séptima",
+   "fecha": "2026-11-29",
    "pp": {
-    "pct": 31.9,
-    "esc": "124-130"
+    "pct": 30.4,
+    "esc": "120-132"
    },
    "psoe": {
-    "pct": 28.6,
-    "esc": "114-120"
+    "pct": 33.0,
+    "esc": "130-140"
    },
    "vox": {
-    "pct": 17.8,
-    "esc": "58-63"
+    "pct": 15.3,
+    "esc": "41-55"
    },
    "fa": {
-    "pct": 5.5,
-    "esc": "8-10"
+    "pct": 7.0,
+    "esc": "8-13"
    },
    "fv": {
-    "pct": 1.6,
-    "esc": "3-4"
+    "pct": null,
+    "esc": "s/d"
    },
    "erc": {
-    "pct": 2.7,
+    "pct": null,
     "esc": "10-12"
    },
    "junts": {
-    "pct": 1.4,
-    "esc": "3-4"
+    "pct": null,
+    "esc": "3-5"
    },
    "bildu": {
-    "pct": 1.6,
+    "pct": null,
     "esc": "6-7"
    },
    "pnv": {
-    "pct": 0.9,
-    "esc": "3-4"
-   },
-   "bng": {
-    "pct": 1.1,
+    "pct": null,
     "esc": "2-3"
    },
+   "bng": {
+    "pct": null,
+    "esc": "2"
+   },
    "cc": {
-    "pct": 0.4,
-    "esc": "0-1"
+    "pct": null,
+    "esc": "1"
    },
    "aa": {
-    "pct": 1.8,
-    "esc": "4-5"
+    "pct": null,
+    "esc": "3-4"
    },
    "podemos": {
-    "pct": 0.6,
+    "pct": null,
     "esc": "0"
    },
    "salf": {
     "pct": null,
-    "esc": "s/d"
+    "esc": "0"
    },
-   "ppvox": "182-193",
-   "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/23/6b048219e9cf4a411a8b4580.html"
+   "ppvox": "161-187",
+   "url": "https://x.com/SWdemoscopia/status/2127115785768145351"
   }
  ],
  "historial": [
@@ -353,6 +353,13 @@
    "psoe": 28.6,
    "vox": 17.6,
    "fa": 7.0
+  },
+  {
+   "fecha": "2026-11-30",
+   "pp": 32.3,
+   "psoe": 30.2,
+   "vox": 16.7,
+   "fa": 6.7
   }
  ],
  "politico": {
