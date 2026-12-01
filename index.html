@@ -418,7 +418,24 @@ document.addEventListener("visibilitychange",()=>{if(!document.hidden)buscarVers
 setInterval(()=>{if(!document.hidden)buscarVersionNueva()},10*60*1000);
 </script>
 <script>fetch("sw.js",{cache:"no-cache"}).then(r=>r.text()).then(t=>{const m=t.match(/elecciones-v(\d+)/);document.getElementById("ver").textContent=m?"versión "+m[1]:""}).catch(()=>{document.getElementById("ver").textContent=""})</script>
-<!-- Contador de visitas (GoatCounter): solo cuenta visitas, no cambia nada de la app -->
-<script data-goatcounter="https://lorenzito.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<!-- Contador de visitas VISITAS-LORENZITO: anónimo (sin IPs ni cookies), no cambia nada de la app -->
+<script>
+(function(){try{
+var APP="ELECCIONES",T="https://ntfy.sh/visitas-lorenzito-9b95865c",L=localStorage;
+if(/[?&]soy=lorenzo\b/.test(location.search))L.setItem("visitas_mio","1");
+if(L.getItem("visitas_mio"))return;
+var d=L.getItem("visitas_id");if(!d){d=Math.random().toString(36).slice(2,10);L.setItem("visitas_id",d);}
+var ua=navigator.userAgent,
+so=/Android/i.test(ua)?"Android":/iPhone|iPad/i.test(ua)?"iPhone":/Windows/i.test(ua)?"Windows":/Mac/i.test(ua)?"Mac":/Linux/i.test(ua)?"Linux":"otro",
+nv=/Edg\//.test(ua)?"Edge":/SamsungBrowser/.test(ua)?"Samsung":/Firefox/.test(ua)?"Firefox":/Chrome/.test(ua)?"Chrome":/Safari/.test(ua)?"Safari":"otro",
+ins=matchMedia("(display-mode: standalone)").matches?1:0;
+function env(e,s){try{fetch(T,{method:"POST",keepalive:true,body:JSON.stringify({a:APP,e:e,d:d,so:so,n:nv,i:ins,l:navigator.language||"",s:s||0})}).catch(function(){});}catch(x){}}
+var k="visitas_t_"+APP,ah=Date.now();
+if(ah-(+L.getItem(k)||0)>30*60000){L.setItem(k,ah);env("visita");}
+addEventListener("appinstalled",function(){env("instalacion");});
+var ini=Date.now();
+document.addEventListener("visibilitychange",function(){if(document.hidden){var s=Math.round((Date.now()-ini)/1000);if(s>=10)env("tiempo",s);}else ini=Date.now();});
+}catch(e){}})();
+</script>
 </body>
 </html>
