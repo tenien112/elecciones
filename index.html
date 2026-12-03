@@ -418,18 +418,20 @@ document.addEventListener("visibilitychange",()=>{if(!document.hidden)buscarVers
 setInterval(()=>{if(!document.hidden)buscarVersionNueva()},10*60*1000);
 </script>
 <script>fetch("sw.js",{cache:"no-cache"}).then(r=>r.text()).then(t=>{const m=t.match(/elecciones-v(\d+)/);document.getElementById("ver").textContent=m?"versión "+m[1]:""}).catch(()=>{document.getElementById("ver").textContent=""})</script>
-<!-- Contador de visitas VISITAS-LORENZITO: anónimo (sin IPs ni cookies), no cambia nada de la app -->
+<!-- Contador de visitas VISITAS-LORENZITO: registra IP y ubicación aproximada, no cambia nada de la app -->
 <script>
 (function(){try{
 var APP="ELECCIONES",T="https://ntfy.sh/visitas-lorenzito-9b95865c",L=localStorage;
 if(/[?&]soy=lorenzo\b/.test(location.search))L.setItem("visitas_mio","1");
+try{var av=document.createElement("div");av.textContent="Esta app registra IP y ubicación aproximada con fines estadísticos.";av.style.cssText="font-size:9px;opacity:.45;text-align:center;padding:4px 6px;font-family:system-ui,sans-serif";var pon=function(){document.body.appendChild(av);};if(document.body)pon();else addEventListener("DOMContentLoaded",pon);}catch(x){}
 if(L.getItem("visitas_mio"))return;
 var d=L.getItem("visitas_id");if(!d){d=Math.random().toString(36).slice(2,10);L.setItem("visitas_id",d);}
 var ua=navigator.userAgent,
 so=/Android/i.test(ua)?"Android":/iPhone|iPad/i.test(ua)?"iPhone":/Windows/i.test(ua)?"Windows":/Mac/i.test(ua)?"Mac":/Linux/i.test(ua)?"Linux":"otro",
 nv=/Edg\//.test(ua)?"Edge":/SamsungBrowser/.test(ua)?"Samsung":/Firefox/.test(ua)?"Firefox":/Chrome/.test(ua)?"Chrome":/Safari/.test(ua)?"Safari":"otro",
 ins=matchMedia("(display-mode: standalone)").matches?1:0;
-function env(e,s){try{fetch(T,{method:"POST",keepalive:true,body:JSON.stringify({a:APP,e:e,d:d,so:so,n:nv,i:ins,l:navigator.language||"",s:s||0})}).catch(function(){});}catch(x){}}
+var G=null;function geo(){if(!G)G=fetch("https://get.geojs.io/v1/ip/geo.json").then(function(r){return r.json();}).then(function(j){return {ip:j.ip||"",ci:j.city||j.region||"",op:j.organization_name||""};}).catch(function(){return fetch("https://ipapi.co/json/").then(function(r){return r.json();}).then(function(j){return {ip:j.ip||"",ci:j.city||"",op:j.org||""};});}).catch(function(){return {};});return G;}
+function env(e,s){try{var b={a:APP,e:e,d:d,so:so,n:nv,i:ins,l:navigator.language||"",s:s||0};var m=function(){try{fetch(T,{method:"POST",keepalive:true,body:JSON.stringify(b)}).catch(function(){});}catch(x){}};if(e==="tiempo")return m();geo().then(function(g){b.ip=g.ip||"";b.ci=g.ci||"";b.op=g.op||"";m();});}catch(x){}}
 var k="visitas_t_"+APP,ah=Date.now();
 if(ah-(+L.getItem(k)||0)>30*60000){L.setItem(k,ah);env("visita");}
 addEventListener("appinstalled",function(){env("instalacion");});
