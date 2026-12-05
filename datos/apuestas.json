@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T01:10:04+01:00",
+ "actualizado": "2026-12-05T09:24:14+01:00",
  "nota": "",
  "ganar": [
   {
@@ -49,8 +49,8 @@
    "mercado": "Próximo presidente del Gobierno",
    "fecha": "2026-12-05",
    "tipo": "prob",
-   "pp": 96.6,
-   "psoe": 0.5,
+   "pp": 96.9,
+   "psoe": 0.6,
    "vox": 0.1,
    "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443"
   },
@@ -70,7 +70,7 @@
    "fecha": "2026-12-05",
    "tipo": "prob",
    "pp": 97.5,
-   "psoe": 1.5,
+   "psoe": 2.0,
    "vox": 1.0,
    "url": "https://kalshi.com/markets/kxspanishpm"
   }
@@ -213,8 +213,8 @@
    "fecha": "2026-12-05",
    "gan_pp": 95.1,
    "gan_psoe": 10.2,
-   "gob_pp": 97.7,
-   "gob_psoe": 0.9
+   "gob_pp": 97.8,
+   "gob_psoe": 1.1
   }
  ]
 }
