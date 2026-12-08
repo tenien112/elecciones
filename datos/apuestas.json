@@ -1,21 +1,11 @@
 {
- "actualizado": "2026-12-07T15:10:08+01:00",
+ "actualizado": "2026-12-08T04:46:26+01:00",
  "nota": "",
  "ganar": [
   {
-   "casa": "Polymarket",
-   "mercado": "Partido con más escaños",
-   "fecha": "2026-11-30",
-   "tipo": "prob",
-   "pp": 100.0,
-   "psoe": 0.1,
-   "vox": 0.1,
-   "url": "https://polymarket.com/event/spain-general-election-winner"
-  },
-  {
    "casa": "Manifold (dinero ficticio)",
    "mercado": "Partido ganador",
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "tipo": "prob",
    "pp": 99.2,
    "psoe": 0.8,
@@ -25,7 +15,7 @@
   {
    "casa": "Manifold 2 (dinero ficticio)",
    "mercado": "Partido con más escaños",
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "tipo": "prob",
    "pp": 86.0,
    "psoe": 13.9,
@@ -37,17 +27,17 @@
   {
    "casa": "Polymarket",
    "mercado": "Próximo presidente del Gobierno",
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "tipo": "prob",
-   "pp": 96.8,
+   "pp": 96.7,
    "psoe": 0.4,
-   "vox": 0.1,
+   "vox": 0.2,
    "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443"
   },
   {
    "casa": "Manifold (dinero ficticio)",
    "mercado": "Próximo presidente del Gobierno",
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "tipo": "prob",
    "pp": 99.0,
    "psoe": 0.6,
@@ -57,9 +47,9 @@
   {
    "casa": "Kalshi",
    "mercado": "Próximo presidente del Gobierno",
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "tipo": "prob",
-   "pp": 97.5,
+   "pp": 98.0,
    "psoe": 2.0,
    "vox": 1.0,
    "url": "https://kalshi.com/markets/kxspanishpm"
@@ -218,6 +208,13 @@
    "gan_pp": 95.1,
    "gan_psoe": 4.9,
    "gob_pp": 97.8,
+   "gob_psoe": 1.0
+  },
+  {
+   "fecha": "2026-12-08",
+   "gan_pp": 92.6,
+   "gan_psoe": 7.4,
+   "gob_pp": 97.9,
    "gob_psoe": 1.0
   }
  ]
