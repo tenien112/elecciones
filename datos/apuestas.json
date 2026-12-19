@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T02:39:14+01:00",
+ "actualizado": "2026-12-19T08:47:27+01:00",
  "nota": "",
  "ganar": [
   {
@@ -50,7 +50,7 @@
    "fecha": "2026-12-19",
    "tipo": "prob",
    "pp": 97.5,
-   "psoe": 2.0,
+   "psoe": 1.0,
    "vox": 1.0,
    "url": "https://kalshi.com/markets/kxspanishpm"
   }
@@ -292,7 +292,7 @@
    "gan_pp": 92.6,
    "gan_psoe": 7.4,
    "gob_pp": 97.7,
-   "gob_psoe": 1.0
+   "gob_psoe": 0.7
   }
  ]
 }
