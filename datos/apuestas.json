@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-19T22:39:47+01:00",
+ "actualizado": "2026-12-20T01:52:09+01:00",
  "nota": "",
  "ganar": [
   {
    "casa": "Manifold (dinero ficticio)",
    "mercado": "Partido ganador",
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-20",
    "tipo": "prob",
    "pp": 99.2,
    "psoe": 0.8,
@@ -15,7 +15,7 @@
   {
    "casa": "Manifold 2 (dinero ficticio)",
    "mercado": "Partido con más escaños",
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-20",
    "tipo": "prob",
    "pp": 86.0,
    "psoe": 13.9,
@@ -27,7 +27,7 @@
   {
    "casa": "Polymarket",
    "mercado": "Próximo presidente del Gobierno",
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-20",
    "tipo": "prob",
    "pp": 97.2,
    "psoe": 0.2,
@@ -37,7 +37,7 @@
   {
    "casa": "Manifold (dinero ficticio)",
    "mercado": "Próximo presidente del Gobierno",
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-20",
    "tipo": "prob",
    "pp": 98.9,
    "psoe": 0.8,
@@ -47,7 +47,7 @@
   {
    "casa": "Kalshi",
    "mercado": "Próximo presidente del Gobierno",
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-20",
    "tipo": "prob",
    "pp": 97.5,
    "psoe": 1.0,
@@ -289,6 +289,13 @@
   },
   {
    "fecha": "2026-12-19",
+   "gan_pp": 92.6,
+   "gan_psoe": 7.4,
+   "gob_pp": 97.9,
+   "gob_psoe": 0.7
+  },
+  {
+   "fecha": "2026-12-20",
    "gan_pp": 92.6,
    "gan_psoe": 7.4,
    "gob_pp": 97.9,
