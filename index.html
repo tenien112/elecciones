@@ -142,7 +142,7 @@ footer{margin-top:28px;text-align:center;color:var(--suave);font-size:12px}
 <div class="card" id="evol"></div>
 </div>
 
-<footer>RADAR ELECCIONES-LORENZITO · by Lorenzo<br>© Lorenzo Moreno Villalba<br>
+<footer>RADAR ELECCIONES-LORENZITO · by Lorenzo<br>© Lorenzo Moreno Villalba<br><span id="ver"></span><br>
 <span style="opacity:.7">Datos de encuestas publicadas. Los escaños con ≈ son un cálculo aproximado a partir del %.</span></footer>
 <div id="toast"></div>
 
@@ -417,7 +417,12 @@ async function buscarVersionNueva(){
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)buscarVersionNueva()});
 setInterval(()=>{if(!document.hidden)buscarVersionNueva()},10*60*1000);
 </script>
-<script>fetch("sw.js",{cache:"no-cache"}).then(r=>r.text()).then(t=>{const m=t.match(/elecciones-v(\d+)/);document.getElementById("ver").textContent=m?"versión "+m[1]:""}).catch(()=>{document.getElementById("ver").textContent=""})</script>
+<script>
+// Cambiar APP_VERSION en cada actualización.
+const APP_VERSION = "2026.12.22-1";
+// Pie: versión y fecha de la última actualización (la fecha sale de APP_VERSION, no hay que tocarla aparte)
+{ const f = APP_VERSION.split("-")[0].split("."); document.getElementById("ver").textContent = `Versión ${APP_VERSION} · Actualizada el ${f[2]}/${f[1]}/${f[0]}`; }
+</script>
 <!-- Contador de visitas VISITAS-LORENZITO: registra IP y ubicación aproximada, no cambia nada de la app -->
 <script>
 (function(){try{
